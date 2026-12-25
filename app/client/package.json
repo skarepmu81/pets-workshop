@@ -14,7 +14,7 @@
     "test:e2e:chromium": "playwright test --project=chromium"
   },
   "dependencies": {
-    "@astrojs/node": "^10.0.4",
+    "@astrojs/node": "^11.2.2",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.14",
     "esbuild-wasm": "^0.28.2",
